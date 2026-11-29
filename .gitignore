@@ -1,0 +1,13 @@
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# eNSP working artifacts (keep only the packaged zip under ensp/)
+*.efz
+*.zip.tmp
+
+# Editor
+*.swp
+.idea/
+.vscode/
